@@ -1,26 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
-  "headers": [
-    {
-      "source": "/magnific-automation/index.md",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex"
-        }
-      ]
-    },
-    {
-      "source": "/higgsfield-automation/index.md",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex"
-        }
-      ]
-    }
-  ],
   "redirects": [
     {
       "source": "/magnific-automation/guide",
@@ -43,58 +23,28 @@
       "permanent": true
     },
     {
-      "source": "/higgsfield-automation/ai",
-      "destination": "/higgsfield-automation/llms-full.txt",
-      "statusCode": 301
-    },
-    {
-      "source": "/higgsfield-automation/ai.html",
-      "destination": "/higgsfield-automation/llms-full.txt",
-      "statusCode": 301
-    },
-    {
-      "source": "/higgsfield-automation/privacy.html",
-      "destination": "/higgsfield-automation/privacy",
+      "source": "/magnific-automation/ai(.html)?",
+      "destination": "https://curiousmgr.me/magnific-automation/llms-full.txt",
       "permanent": true
     },
     {
-      "source": "/higgsfield-automation/terms.html",
-      "destination": "/higgsfield-automation/terms",
+      "source": "/higgsfield-automation/ai(.html)?",
+      "destination": "https://curiousmgr.me/higgsfield-automation/llms-full.txt",
       "permanent": true
     },
     {
-      "source": "/higgsfield-automation/contact.html",
-      "destination": "/higgsfield-automation/contact",
+      "source": "/magnific-automation/:path*",
+      "destination": "https://curiousmgr.me/magnific-automation/:path*",
       "permanent": true
     },
     {
-      "source": "/magnific-automation/ai",
-      "destination": "/magnific-automation/llms-full.txt",
-      "statusCode": 301
-    },
-    {
-      "source": "/magnific-automation/ai.html",
-      "destination": "/magnific-automation/llms-full.txt",
-      "statusCode": 301
-    },
-    {
-      "source": "/magnific-automation/privacy.html",
-      "destination": "/magnific-automation/privacy",
+      "source": "/higgsfield-automation/:path*",
+      "destination": "https://curiousmgr.me/higgsfield-automation/:path*",
       "permanent": true
     },
     {
-      "source": "/magnific-automation/terms.html",
-      "destination": "/magnific-automation/terms",
-      "permanent": true
-    },
-    {
-      "source": "/magnific-automation/contact.html",
-      "destination": "/magnific-automation/contact",
-      "permanent": true
-    },
-    {
-      "source": "/magnific-automation/refund.html",
-      "destination": "/magnific-automation/refund",
+      "source": "/flow-automation/:path*",
+      "destination": "https://curiousmgr.me/flow-automation/:path*",
       "permanent": true
     }
   ]

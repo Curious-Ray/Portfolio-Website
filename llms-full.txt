@@ -19,20 +19,20 @@ The products are independent tools. They are not official products of the servic
 Magnific Automation is a browser extension for queueing Magnific image and video generation workflows. It is designed for users who have many prompts or source images and want less manual repetition while working inside their own logged-in Magnific session.
 
 Deep product reference:
-https://www.deepakthapa.dev/magnific-automation/llms-full.txt
+https://curiousmgr.me/magnific-automation/llms-full.txt
 
 Canonical product page:
-https://www.deepakthapa.dev/magnific-automation
+https://curiousmgr.me/magnific-automation/
 
 ### Higgsfield Automation
 
 Higgsfield Automation is a browser extension for batch-running Higgsfield image and video prompts. It supports spreadsheet/text prompt imports, reference-image matching, prompt chaining, retry handling, CSV reports, and organized downloads.
 
 Deep product reference:
-https://www.deepakthapa.dev/higgsfield-automation/llms-full.txt
+https://curiousmgr.me/higgsfield-automation/llms-full.txt
 
 Canonical product page:
-https://www.deepakthapa.dev/higgsfield-automation
+https://curiousmgr.me/higgsfield-automation/
 
 ## Product Philosophy
 
