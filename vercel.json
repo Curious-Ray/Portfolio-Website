@@ -111,6 +111,31 @@
       "source": "/flow-automation/:path*",
       "destination": "https://curiousmgr.me/flow-automation/:path*",
       "permanent": true
+    },
+    {
+      "source": "/grok-automation/contact(\\.html)?",
+      "destination": "https://curiousmgr.me/support#grok",
+      "permanent": true
+    },
+    {
+      "source": "/grok-automation/privacy(\\.html)?",
+      "destination": "https://curiousmgr.me/privacy#grok",
+      "permanent": true
+    },
+    {
+      "source": "/grok-automation/terms(\\.html)?",
+      "destination": "https://curiousmgr.me/terms",
+      "permanent": true
+    },
+    {
+      "source": "/grok-automation/",
+      "destination": "https://curiousmgr.me/",
+      "permanent": true
+    },
+    {
+      "source": "/grok-automation/:path*",
+      "destination": "https://curiousmgr.me/",
+      "permanent": true
     }
   ]
 }
