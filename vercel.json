@@ -33,6 +33,21 @@
       "permanent": true
     },
     {
+      "source": "/magnific-automation/",
+      "destination": "https://curiousmgr.me/magnific-automation/",
+      "permanent": true
+    },
+    {
+      "source": "/higgsfield-automation/",
+      "destination": "https://curiousmgr.me/higgsfield-automation/",
+      "permanent": true
+    },
+    {
+      "source": "/flow-automation/",
+      "destination": "https://curiousmgr.me/flow-automation/",
+      "permanent": true
+    },
+    {
       "source": "/magnific-automation/:path*",
       "destination": "https://curiousmgr.me/magnific-automation/:path*",
       "permanent": true
