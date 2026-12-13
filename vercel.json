@@ -33,6 +33,56 @@
       "permanent": true
     },
     {
+      "source": "/magnific-automation/privacy",
+      "destination": "https://curiousmgr.me/privacy#magnific",
+      "permanent": true
+    },
+    {
+      "source": "/magnific-automation/terms",
+      "destination": "https://curiousmgr.me/terms",
+      "permanent": true
+    },
+    {
+      "source": "/magnific-automation/contact",
+      "destination": "https://curiousmgr.me/support#magnific",
+      "permanent": true
+    },
+    {
+      "source": "/magnific-automation/refund",
+      "destination": "https://curiousmgr.me/refund",
+      "permanent": true
+    },
+    {
+      "source": "/higgsfield-automation/privacy",
+      "destination": "https://curiousmgr.me/privacy#higgsfield",
+      "permanent": true
+    },
+    {
+      "source": "/higgsfield-automation/terms",
+      "destination": "https://curiousmgr.me/terms",
+      "permanent": true
+    },
+    {
+      "source": "/higgsfield-automation/contact",
+      "destination": "https://curiousmgr.me/support#higgsfield",
+      "permanent": true
+    },
+    {
+      "source": "/flow-automation/privacy",
+      "destination": "https://curiousmgr.me/privacy#flow",
+      "permanent": true
+    },
+    {
+      "source": "/flow-automation/terms",
+      "destination": "https://curiousmgr.me/terms",
+      "permanent": true
+    },
+    {
+      "source": "/flow-automation/contact",
+      "destination": "https://curiousmgr.me/support#flow",
+      "permanent": true
+    },
+    {
       "source": "/magnific-automation/",
       "destination": "https://curiousmgr.me/magnific-automation/",
       "permanent": true
